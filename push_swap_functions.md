@@ -850,7 +850,7 @@ Only ONE node will have `cheapest = true` after this function.
 
 ---
 
-## 7. Movement Execution
+## Movement Execution
 
 ### `find_cheapest_node()` - move_a_to_b.c
 ```c
