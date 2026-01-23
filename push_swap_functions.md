@@ -32,7 +32,7 @@ typedef struct s_stack_node
 
 ---
 
-## 1. Main Program Flow
+## Main Program Flow
 
 ### `main()` - push_swap.c
 ```c
@@ -110,7 +110,7 @@ Input: [2, 3, 1]
 
 ---
 
-## 2. Stack Operations
+## Stack Operations
 
 These are the 11 allowed operations from the subject. Each has two parts:
 1. **Static helper**: Does the actual operation
@@ -243,7 +243,7 @@ Think of it as rotating the stack downward/backward.
 
 ---
 
-## 3. Initialization & Validation
+## Initialization & Validation
 
 ### `stack_init()` - stack_init.c
 ```c
@@ -451,7 +451,7 @@ Only when `is_split == true` (single quoted argument was split).
 
 ---
 
-## 4. Sorting Logic - The Turk Algorithm
+## Sorting Logic - The Turk Algorithm
 
 ### `turk_sort()` - turk_sort.c
 ```c
@@ -599,7 +599,7 @@ Properly sorted: [1, 2, 3, 4, 5, 6, 7]
 
 ---
 
-## 5. Metadata Calculation
+## Metadata Calculation
 
 ### `set_above_median()` - cost_a_to_b.c
 ```c
@@ -754,7 +754,7 @@ A is already sorted (or being sorted). Each B element should slot into its corre
 
 ---
 
-## 6. Cost Calculation
+## Cost Calculation
 
 ### `set_push_cost_a_to_b()` - cost_a_to_b.c
 ```c
